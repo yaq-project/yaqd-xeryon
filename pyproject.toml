@@ -39,6 +39,7 @@ dev = ["black", "pre-commit"]
 
 [project.scripts]
 yaqd-xeryon-xls = "yaqd_xeryon._xeryon_xls:XeryonXLS.main"
+yaqd-xeryon = "yaqd_xeryon._cls.main"
 
 
 [tool.black]

@@ -1,6 +1,6 @@
 protocol = "xeryon-xls"
 doc = ""
-traits = ["is-daemon"]
+traits = ["is-daemon", "has-position", "has-limits", "is-homeable", "uses-uart", "has-transformed-position"]
 
 [links]
 source = "https://github.com/yaq-project/yaqd_xeryon"
@@ -10,6 +10,9 @@ bugtracker = "https://github.com/yaq-project/yaqd_xeryon/-/issues"
 PyPI = "https://pypi.org/project/yaqd_xeryon"
 
 [config]
+
+speed.description = "The speed of the stage, in units of mm/s"
+speed.type = "float"
 
 [state]
 

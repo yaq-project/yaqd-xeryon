@@ -1,4 +1,4 @@
-# yaqd_xeryon
+# yaqd-xeryon
 
 [![PyPI](https://img.shields.io/pypi/v/yaqd_xeryon)](https://pypi.org/project/yaqd_xeryon)
 [![Conda](https://img.shields.io/conda/vn/conda-forge/yaqd_xeryon)](https://anaconda.org/conda-forge/yaqd_xeryon)
